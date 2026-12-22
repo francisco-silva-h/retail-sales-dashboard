@@ -1,28 +1,30 @@
-# Retail Sales Dashboard
+# Dashboard de Ventas Retail
 
-## Live Dashboard
+## Dashboard en línea
 
-https://retail-sales-dashboard-gtvwxt9kzssvxkb8y6bnmg.streamlit.app
+[Ver Dashboard Interactivo](https://retail-sales-dashboard-gtvwxt9kzssvxkb8y6bnmg.streamlit.app)
 
-Interactive data analytics dashboard built with Python and Streamlit.
+Dashboard interactivo de análisis de datos desarrollado con Python y Streamlit, orientado al análisis del desempeño comercial de un negocio retail.
 
-## Project Overview
+## Descripción del Proyecto
 
-This project analyzes retail sales data and provides an interactive dashboard to explore key business metrics such as:
+Este proyecto analiza datos de ventas retail mediante un dashboard interactivo que permite explorar indicadores clave del negocio, identificar tendencias y evaluar la rentabilidad de productos y regiones.
 
-- Total revenue
-- Total profit
-- Profit margins
-- Product performance
-- Regional sales trends
-- Pareto analysis of product profitability
+Entre los principales indicadores analizados se encuentran:
 
-The dashboard allows filtering by:
+- Ingresos totales por ventas.
+- Utilidad total.
+- Márgenes de rentabilidad.
+- Desempeño de productos.
+- Tendencias de ventas por región.
+- Análisis de Pareto (regla 80/20) aplicado a la rentabilidad de los productos.
 
-- Region
-- Product
+El dashboard permite filtrar la información según:
 
-## Tech Stack
+- Región.
+- Producto.
+
+## Tecnologías Utilizadas
 
 - Python
 - Pandas
@@ -30,16 +32,27 @@ The dashboard allows filtering by:
 - Matplotlib
 - Plotly
 
-## Features
+## Funcionalidades
 
-- Interactive dashboard
-- KPI indicators
-- Profit analysis by product
-- Regional performance
-- Pareto analysis (80/20 rule)
+- Dashboard interactivo para explorar los resultados comerciales.
+- Indicadores clave de desempeño (KPIs).
+- Análisis de rentabilidad por producto.
+- Evaluación del desempeño comercial por región.
+- Análisis de Pareto para identificar los productos que concentran la mayor proporción de las utilidades.
 
-## Run the project locally
+## Ejecución Local
+
+Para ejecutar el proyecto en tu equipo:
+
+1. Clonar el repositorio.
+2. Instalar las dependencias:
 
 ```bash
 pip install -r requirements.txt
+```
+
+3. Ejecutar el dashboard:
+
+```bash
 streamlit run dashboard.py
+```
